@@ -12,15 +12,15 @@ AMC Charges ?
 
 Admin Portal Can be Create Below Roles
 
-White Label Creation (Resellings Options) 
+1. White Label Creation (Resellings Options) 
 Unlimited Super Distributor, Master Distributor , Distributor creation  & Retailer creation & Members 
-White Label User Can be Create roles Option below list given that
+2. White Label User Can be Create roles Option below list given that
 Unlimited ( Super Distributor & Master Distributor & Distributor &  Retailer creation )
-Super Distributor Can be Create roles Option below list given that 
+3. Super Distributor Can be Create roles Option below list given that 
 Unlimited ( Master Distributor & Distributor &  Retailer creation )
-Master Distributor Can be Create roles Option below list given that
+4. Master Distributor Can be Create roles Option below list given that
 Unlimited Distributor &  Retailer creation )
-Distributor Can be Create roles Option below list given that
+5. Distributor Can be Create roles Option below list given that
 Unlimited  Retailer creation 
 Retailer
 Single Wallet multi service
@@ -69,24 +69,24 @@ Retailer Panel.
 Members Registered Panel.
 API User Panel.
 Users Control
-Create New Users.
-Users Services Option.
-Users Commission settings
-Users to users Transfer.
-Users Update.
-Users block Amount.
-Users Daily report.
-Users Commission report.
-User daily Earning Reports.
-Users transaction Reports.
-User Daybook reports.
-Users to API switch
- Users Active/De-Active
-Users Password Check.
-User Account Edit.
-User Fund Transfer.
-User to User Change.
-User Commission Change.
+1. Create New Users.
+1. Users Services Option.
+1. Users Commission settings
+1. Users to users Transfer.
+1. Users Update.
+1. Users block Amount.
+1. Users Daily report.
+1. Users Commission report.
+1. User daily Earning Reports.
+1. Users transaction Reports.
+1. User Daybook reports.
+1. Users to API switch
+1.  Users Active/De-Active
+1. Users Password Check.
+1. User Account Edit.
+1. User Fund Transfer.
+1. User to User Change.
+1. User Commission Change.
 Admin Report.
 Recharges Report.
 Live recharge Report
